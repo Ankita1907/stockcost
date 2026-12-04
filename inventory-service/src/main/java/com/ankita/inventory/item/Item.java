@@ -14,7 +14,7 @@ public class Item {
     private Long id;
 
     @Column (nullable = false , length =40, unique = true)
-    private String item_number;
+    private String itemNumber;
 
     @Column (length = 255)
     private String description;
@@ -28,8 +28,8 @@ public class Item {
     public Long getId() {
         return id;
     }
-    public String getItem_number() {
-        return item_number;
+    public String getItemNumber() {
+        return itemNumber;
     }
     public String getDescription() {
         return description;
@@ -46,8 +46,8 @@ public class Item {
         createdAt = Instant.now();
     }
 
-    public void setItem_number(String item_number) {
-        this.item_number = item_number;
+    public void setItemNumber(String itemNumber) {
+        this.itemNumber = itemNumber;
     }
     public void setDescription(String description) {
         this.description = description;
@@ -57,3 +57,5 @@ public class Item {
     }
     
 }
+
+
